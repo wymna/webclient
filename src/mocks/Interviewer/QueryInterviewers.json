@@ -1,0 +1,16 @@
+{
+   "data": {
+        "dataList": [{
+        "id": "E0000000",
+        "name": "TEST",
+        "email": "TEST@example.com",
+        "phone": "123-456-7890",
+        "bu": "Business Unit",
+        "location": "XYZ",
+        "type": "Full-time",
+        "level": "Senior",
+        "skill": "JavaScript"
+    }],
+    "count": 200
+    }
+}

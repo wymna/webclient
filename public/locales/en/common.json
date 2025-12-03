@@ -1,0 +1,32 @@
+{
+  "CheckStauts": {
+    "1": "Pending",
+    "2": "Approved",
+    "3": "Rejected"
+  },
+  "userRole": {
+    "1": "Administrator",
+    "2": "CEO",
+    "3": "VP",
+    "4": "OPSD",
+    "5": "Director",
+    "6": "SPM",
+    "7": "PM",
+    "8": "RecruiterSupervisor",
+    "9": "Recruiter",
+    "10": "Interviewer",
+    "11": "Sales",
+    "12": "ResourceSpecialist"
+  },
+  "login": {
+    "title": "Sign In",
+    "employeeNumber": "Employee Number",
+    "password": "Password",
+    "rememberPassword": "Remember Password",
+    "forgotPassword": "Forgot Password?",
+    "signInButton": "Sign In",
+    "errorMessage": "Account or Password is incorrect.",
+    "language": "Language",
+    "selectLanguage": "Select Language"
+  }
+}

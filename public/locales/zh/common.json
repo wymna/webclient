@@ -1,0 +1,13 @@
+{
+  "login": {
+    "title": "登录",
+    "employeeNumber": "工号",
+    "password": "密码",
+    "rememberPassword": "记住密码",
+    "forgotPassword": "忘记密码？",
+    "signInButton": "登录",
+    "errorMessage": "账号或密码错误。",
+    "language": "语言",
+    "selectLanguage": "选择语言"
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "data": {
+        "dataList": [
+            { "id": "1",
+              "title": "test1", 
+              "Category": 1, 
+              "workingYears": "2", 
+              "status": 2, 
+              "creationTime" : "2024-6-19", 
+              "deadlineDate": "2024-6-20", 
+              "description": "this is description.", 
+              "offerCount": 1, 
+              "interviewers": [], 
+              "hrs": [], 
+              "publisher": {
+                "id": "1", 
+                "name": "user1", 
+                "role": 2, 
+                "email": "test@ms.com", 
+                "gender": 1, 
+                "telephone": "123456", 
+                "avatar": "", 
+                "creationTime": "2024-6-17"
+              },
+              "needGM": true
+            }
+        ]
+    }
+}

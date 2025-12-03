@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "incremental": true,  // 启用增量编译，加快重新编译的速度
+    "target": "ESNEXT",  // 目标 JavaScript 版本为 ESNext
+    "jsx": "react-jsx",  // 使用 React 的 JSX 语法
+    "lib": ["ES6", "DOM"],  // 使用 ES6 和 DOM 标准库
+    "experimentalDecorators": true,  // 启用实验性的装饰器支持
+    "emitDecoratorMetadata": true,  // 发出装饰器的元数据
+    "module": "ESNext",  // 使用 ESNext 模块系统
+    "rootDir": "./src",  // 根目录为 ./src
+    "moduleResolution": "node",  // 使用 Node.js 风格的模块解析
+    "baseUrl": "./src",  // 基础路径为 ./src
+    "paths": {
+      "@styled/*": ["./styled/*"],  // 配置自定义路径别名
+      "@component/*": ["./component/*"],
+      "@store/*":["./store/*"],
+      "@utils/*":["./utils/*"],
+      "@type/*":["./types/*"],
+      "@assets/*":["./assets/*"],
+      "@modules/*":["./modules/*"]
+    },
+    "allowJs": true,  // 允许编译 JavaScript 文件
+    "sourceMap": true,  // 生成源映射文件
+    "outDir": "./dist/es",  // 输出目录为 ./dist/es
+    "allowSyntheticDefaultImports": true,  // 允许使用合成默认导入
+    "esModuleInterop": true,  // 允许使用 CommonJS 模块的默认导入和导出
+    "forceConsistentCasingInFileNames": true,  // 强制文件名大小写一致性
+    "resolveJsonModule": true,  // 解析 JSON 模块
+    "strict": true,  // 启用所有严格类型检查选项
+    "noImplicitAny": true,
+    "skipLibCheck": true , // 跳过对声明文件的检查，
+    // "noUnusedLocals": true, //检查没有用的声明
+    // "noUnusedParameters": true,
+  },
+  "include": ["src/**/*", "src/global.d.ts","src/assets/assets.d.ts"],  // 包含的文件和文件夹
+  "exclude": [
+    "node_modules",  // 排除的文件和文件夹
+  ]
+}

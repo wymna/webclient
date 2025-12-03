@@ -1,0 +1,18 @@
+{
+    "schedule": {
+        "1": "TechnicalInterview",
+        "2": "ClientInterview",
+        "3": "Comprehensive",
+        "4": "ResumeScreening",
+        "5": "OfferCommunicate",
+        "6": "ScheduleTechnical",
+        "7": "ScheduleClient",
+        "8": "ScheduleComprehensive",
+        "9": "PMConfirm"
+    },
+    "status": {
+        "0": "Processing",
+        "1": "Passed",
+        "2": "Failed"
+    }
+}
